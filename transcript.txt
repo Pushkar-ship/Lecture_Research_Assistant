@@ -1,0 +1,12 @@
+00:00 | Today we will learn the basics of data analytics.
+00:15 | Data analytics is the process of examining data to answer questions and support decisions.
+00:35 | Data collection is the first step. We gather information from databases, surveys, and files.
+01:00 | Data cleaning removes duplicates, corrects errors, and handles missing values.
+01:25 | Python and Pandas help us clean and transform large datasets.
+01:50 | SQL is used to retrieve, filter, join, and summarize data from databases.
+02:15 | Exploratory data analysis helps identify patterns, trends, and unusual values.
+02:40 | Data visualization communicates insights through charts and graphs.
+03:05 | Power BI helps analysts build interactive dashboards and monitor business performance.
+03:30 | A KPI is a measurable indicator used to track progress toward a business goal.
+03:55 | For example, conversion rate measures the percentage of visitors who become customers.
+04:20 | Finally, analysts communicate their findings and recommend actions based on the evidence.
